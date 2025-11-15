@@ -1,0 +1,122 @@
+[
+  {
+    "id": "welcome",
+    "translation": "स्वागत है"
+  },
+  {
+    "id": "login",
+    "translation": "लॉगिन"
+  },
+  {
+    "id": "logout",
+    "translation": "लॉगआउट"
+  },
+  {
+    "id": "dashboard",
+    "translation": "डैशबोर्ड"
+  },
+  {
+    "id": "save",
+    "translation": "सहेजें"
+  },
+  {
+    "id": "cancel",
+    "translation": "रद्द करें"
+  },
+  {
+    "id": "delete",
+    "translation": "हटाएं"
+  },
+  {
+    "id": "edit",
+    "translation": "संपादित करें"
+  },
+  {
+    "id": "create",
+    "translation": "बनाएं"
+  },
+  {
+    "id": "update",
+    "translation": "अपडेट करें"
+  },
+  {
+    "id": "submit",
+    "translation": "सबमिट करें"
+  },
+  {
+    "id": "search",
+    "translation": "खोजें"
+  },
+  {
+    "id": "filter",
+    "translation": "फ़िल्टर करें"
+  },
+  {
+    "id": "settings",
+    "translation": "सेटिंग्स"
+  },
+  {
+    "id": "profile",
+    "translation": "प्रोफ़ाइल"
+  },
+  {
+    "id": "email",
+    "translation": "ईमेल"
+  },
+  {
+    "id": "password",
+    "translation": "पासवर्ड"
+  },
+  {
+    "id": "username",
+    "translation": "उपयोगकर्ता नाम"
+  },
+  {
+    "id": "name",
+    "translation": "नाम"
+  },
+  {
+    "id": "loading",
+    "translation": "लोड हो रहा है..."
+  },
+  {
+    "id": "error",
+    "translation": "त्रुटि"
+  },
+  {
+    "id": "success",
+    "translation": "सफलता"
+  },
+  {
+    "id": "confirm",
+    "translation": "पुष्टि करें"
+  },
+  {
+    "id": "close",
+    "translation": "बंद करें"
+  },
+  {
+    "id": "back",
+    "translation": "वापस"
+  },
+  {
+    "id": "next",
+    "translation": "अगला"
+  },
+  {
+    "id": "previous",
+    "translation": "पिछला"
+  },
+  {
+    "id": "home",
+    "translation": "होम"
+  },
+  {
+    "id": "about",
+    "translation": "के बारे में"
+  },
+  {
+    "id": "contact",
+    "translation": "संपर्क करें"
+  }
+]

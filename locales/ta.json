@@ -1,0 +1,122 @@
+[
+  {
+    "id": "welcome",
+    "translation": "வரவேற்பு"
+  },
+  {
+    "id": "login",
+    "translation": "உள்நுழை"
+  },
+  {
+    "id": "logout",
+    "translation": "வெளியேறு"
+  },
+  {
+    "id": "dashboard",
+    "translation": "டாஷ்போர்டு"
+  },
+  {
+    "id": "save",
+    "translation": "சேமி"
+  },
+  {
+    "id": "cancel",
+    "translation": "ரத்துசெய்"
+  },
+  {
+    "id": "delete",
+    "translation": "நீக்கு"
+  },
+  {
+    "id": "edit",
+    "translation": "திருத்து"
+  },
+  {
+    "id": "create",
+    "translation": "உருவாக்கு"
+  },
+  {
+    "id": "update",
+    "translation": "புதுப்பி"
+  },
+  {
+    "id": "submit",
+    "translation": "சமர்ப்பி"
+  },
+  {
+    "id": "search",
+    "translation": "தேடு"
+  },
+  {
+    "id": "filter",
+    "translation": "வடிகட்டு"
+  },
+  {
+    "id": "settings",
+    "translation": "அமைப்புகள்"
+  },
+  {
+    "id": "profile",
+    "translation": "சுயவிவரம்"
+  },
+  {
+    "id": "email",
+    "translation": "மின்னஞ்சல்"
+  },
+  {
+    "id": "password",
+    "translation": "கடவுச்சொல்"
+  },
+  {
+    "id": "username",
+    "translation": "பயனர்பெயர்"
+  },
+  {
+    "id": "name",
+    "translation": "பெயர்"
+  },
+  {
+    "id": "loading",
+    "translation": "ஏற்றுகிறது..."
+  },
+  {
+    "id": "error",
+    "translation": "பிழை"
+  },
+  {
+    "id": "success",
+    "translation": "வெற்றி"
+  },
+  {
+    "id": "confirm",
+    "translation": "உறுதிப்படுத்து"
+  },
+  {
+    "id": "close",
+    "translation": "மூடு"
+  },
+  {
+    "id": "back",
+    "translation": "பின்"
+  },
+  {
+    "id": "next",
+    "translation": "அடுத்து"
+  },
+  {
+    "id": "previous",
+    "translation": "முந்தைய"
+  },
+  {
+    "id": "home",
+    "translation": "வீடு"
+  },
+  {
+    "id": "about",
+    "translation": "பற்றி"
+  },
+  {
+    "id": "contact",
+    "translation": "தொடர்பு"
+  }
+]

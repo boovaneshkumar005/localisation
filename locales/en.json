@@ -1,0 +1,122 @@
+[
+  {
+    "id": "welcome",
+    "translation": "Welcome"
+  },
+  {
+    "id": "login",
+    "translation": "Login"
+  },
+  {
+    "id": "logout",
+    "translation": "Logout"
+  },
+  {
+    "id": "dashboard",
+    "translation": "Dashboard"
+  },
+  {
+    "id": "save",
+    "translation": "Save"
+  },
+  {
+    "id": "cancel",
+    "translation": "Cancel"
+  },
+  {
+    "id": "delete",
+    "translation": "Delete"
+  },
+  {
+    "id": "edit",
+    "translation": "Edit"
+  },
+  {
+    "id": "create",
+    "translation": "Create"
+  },
+  {
+    "id": "update",
+    "translation": "Update"
+  },
+  {
+    "id": "submit",
+    "translation": "Submit"
+  },
+  {
+    "id": "search",
+    "translation": "Search"
+  },
+  {
+    "id": "filter",
+    "translation": "Filter"
+  },
+  {
+    "id": "settings",
+    "translation": "Settings"
+  },
+  {
+    "id": "profile",
+    "translation": "Profile"
+  },
+  {
+    "id": "email",
+    "translation": "Email"
+  },
+  {
+    "id": "password",
+    "translation": "Password"
+  },
+  {
+    "id": "username",
+    "translation": "Username"
+  },
+  {
+    "id": "name",
+    "translation": "Name"
+  },
+  {
+    "id": "loading",
+    "translation": "Loading..."
+  },
+  {
+    "id": "error",
+    "translation": "Error"
+  },
+  {
+    "id": "success",
+    "translation": "Success"
+  },
+  {
+    "id": "confirm",
+    "translation": "Confirm"
+  },
+  {
+    "id": "close",
+    "translation": "Close"
+  },
+  {
+    "id": "back",
+    "translation": "Back"
+  },
+  {
+    "id": "next",
+    "translation": "Next"
+  },
+  {
+    "id": "previous",
+    "translation": "Previous"
+  },
+  {
+    "id": "home",
+    "translation": "Home"
+  },
+  {
+    "id": "about",
+    "translation": "About"
+  },
+  {
+    "id": "contact",
+    "translation": "Contact"
+  }
+]
